@@ -49,14 +49,16 @@ car_data = {
 search_criteria = (2016, 1.5, 30000)
 
 
-def find_car(year, engine_volume, price):    
+def find_car(year, engine_volume, price):
     filtered_cars = []
+
     for car_name, car_info in car_data.items():
-        if car_info[1]>= year and car_info[2]>=engine_volume and car_info[4]<= price:
+        if car_info[1] >= year and car_info[2] >= engine_volume and car_info[4] <= price:
             filtered_cars.append((car_name, car_info))
-            filtered_cars.sort(key=lambda car: car[1][4])
-            filtered_cars = filtered_cars[:5]
-    print(filtered_cars)
+
+    filtered_cars.sort(key=lambda car: car[1][4])
+
+    return filtered_cars[:5]
         
 find_car(2016, 1.5, 30000)
 
