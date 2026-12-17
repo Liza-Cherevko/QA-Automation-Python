@@ -1,22 +1,20 @@
-#list
-#my_list=[1,2,3,'Liza', 'Test']
-
-#tuple
-#cort= ('test1', 'test2', 23423)
-
-#set
-#my_set={1,2,3,4}
-
-#dictionary
-#my_dict={'name':'Liza', 'age':26, 'city': 'Dnipro'}
-#my_dict['sex']='female'
-#print(my_dict)
+import unittest
+from task import sum_calculation_01
+from hw_12 import func_2
 
 
-a = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
-b = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+class TestSumCalculation(unittest.TestCase):
+    def test_positive_numbers(self):
+     self.assertEqual(sum_calculation_01 (5,10), 15)
 
-result = list(set(a)&set(b))
-print(result)
+    def test_negative_numbers(self):
+     self.assertEqual(sum_calculation_01 (-5,-10), -15)
 
-print('sjfklsdjflsjflsjflsjfs')
+class TestStringcalCulation(unittest.TestCase):
+      def test_invalid_value(self):
+         self.assertEqual(func_2(['qwerty1,2,3']), ['Не можу це зробити!'])
+      
+      def test_negative_value(self):
+         self.assertEqual(func_2(['-1,-2,-3']),[-6])
+    
+

@@ -10,3 +10,6 @@ class Wagon:
 
 train_1=Train()
 print(train_1.train[0].is_locomotive)
+
+def sum_calculation_01(n1, n2):
+    return n1 + n2
