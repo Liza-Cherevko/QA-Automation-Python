@@ -1,0 +1,35 @@
+Шпаргалка: как получать элементы
+1. Список (list)
+В списке обращаемся по индексу.
+
+fruits = ["apple", "banana", "orange"]
+
+fruits[0]  # apple
+fruits[1]  # banana
+fruits[-1] # orange
+
+
+
+
+2. Словарь (dict)
+В словаре обращаемся по ключу и получаем значение.
+products = {
+    "apple": 30,
+    "banana": 45
+}
+
+products["apple"]  # 30
+products["banana"] # 45
+
+
+3. Проверка наличия
+"apple" in products  # True
+"orange" in products # False
+
+
+Важно: in для словаря проверяет наличие именно ключа.
+4. Получение значения безопасным способом
+products.get("apple")  # 30
+products.get("orange") # None
+
+В отличие от products["orange"], метод .get() не выдаст ошибку, если ключ отсутствует.
